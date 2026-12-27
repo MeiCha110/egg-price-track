@@ -1,0 +1,16 @@
+{
+  "name": "egg-price-tracker",
+  "version": "1.0.0",
+  "description": "台灣蛋價觀測站 - 通貨膨脹物價追蹤網站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
